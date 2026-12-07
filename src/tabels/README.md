@@ -1,7 +1,8 @@
 # BMI-Tabelle
 
-Über den Tab Tabelle werden gespeicherte Einträge angezeigt:
-ID, Name, Größe, Gewicht, BMI, Kategorie und Datum.
+
+Über den Tab **Tabelle** werden gespeicherte Einträge angezeigt:
+**ID, Name, Größe, Gewicht, BMI, Kategorie und Datum**.
 
 ## Verwendung
 
