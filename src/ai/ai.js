@@ -1,4 +1,3 @@
-import express from "express";
 
 
 
@@ -6,7 +5,7 @@ import express from "express";
 // =====================================
 // OPENROUTER KONFIGURATION
 // =====================================
-
+//
 const API_URL = "https://openrouter.ai/api/v1/responses";
 
 const API_KEY = "";
